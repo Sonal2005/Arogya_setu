@@ -1,0 +1,327 @@
+{
+    "originalFileName": "google_sheet.csv",
+    "uploadedAt": "2025-08-06 11:07:19",
+    "uploadedBy": 2,
+    "meetingId": "3",
+    "fileType": "attendance",
+    "data": [
+        {
+            "Name": "Dr parmeshwari lal",
+            "Login Time": "31\/07\/2025 14:21:00",
+            "Duration": "129 minutes"
+        },
+        {
+            "Name": "Dr Vijay Laxmi Anant",
+            "Login Time": "31\/07\/2025 14:26:00",
+            "Duration": "123 minutes"
+        },
+        {
+            "Name": "Nandlal bhuaarya",
+            "Login Time": "31\/07\/2025 14:27:00",
+            "Duration": "123 minutes"
+        },
+        {
+            "Name": "Dr. Ankit Khandelwal",
+            "Login Time": "31\/07\/2025 14:27:00",
+            "Duration": "122 minutes"
+        },
+        {
+            "Name": "Mridula",
+            "Login Time": "31\/07\/2025 14:27:00",
+            "Duration": "122 minutes"
+        },
+        {
+            "Name": "DR PANKAJ KISHORE",
+            "Login Time": "31\/07\/2025 14:28:00",
+            "Duration": "121 minutes"
+        },
+        {
+            "Name": "Nikita gupta",
+            "Login Time": "31\/07\/2025 14:29:00",
+            "Duration": "120 minutes"
+        },
+        {
+            "Name": "RAHUL TIWARI",
+            "Login Time": "31\/07\/2025 14:31:00",
+            "Duration": "118 minutes"
+        },
+        {
+            "Name": "DR.DIVYANK PANDEY",
+            "Login Time": "31\/07\/2025 14:33:00",
+            "Duration": "116 minutes"
+        },
+        {
+            "Name": "Dr.Swagata Misra",
+            "Login Time": "31\/07\/2025 14:33:00",
+            "Duration": "116 minutes"
+        },
+        {
+            "Name": "Ritambhara Sharma",
+            "Login Time": "31\/07\/2025 14:34:00",
+            "Duration": "115 minutes"
+        },
+        {
+            "Name": "Rahul Agrawal",
+            "Login Time": "31\/07\/2025 14:39:00",
+            "Duration": "110 minutes"
+        },
+        {
+            "Name": "Dr. Sargam Yerewar",
+            "Login Time": "31\/07\/2025 14:40:00",
+            "Duration": "109 minutes"
+        },
+        {
+            "Name": "Shivendra Singh Marai",
+            "Login Time": "31\/07\/2025 14:41:00",
+            "Duration": "108 minutes"
+        },
+        {
+            "Name": "Dr Roshan singh",
+            "Login Time": "31\/07\/2025 14:43:00",
+            "Duration": "106 minutes"
+        },
+        {
+            "Name": "Dr shweta sonwani",
+            "Login Time": "31\/07\/2025 14:43:00",
+            "Duration": "106 minutes"
+        },
+        {
+            "Name": "Dr Shivangi Vaishnav",
+            "Login Time": "31\/07\/2025 14:45:00",
+            "Duration": "104 minutes"
+        },
+        {
+            "Name": "Dr Ritika Jenifer",
+            "Login Time": "31\/07\/2025 14:45:00",
+            "Duration": "104 minutes"
+        },
+        {
+            "Name": "Dr Sonam Nayak",
+            "Login Time": "31\/07\/2025 14:51:00",
+            "Duration": "98 minutes"
+        },
+        {
+            "Name": "Renuka kashyap",
+            "Login Time": "31\/07\/2025 14:51:00",
+            "Duration": "98 minutes"
+        },
+        {
+            "Name": "Jasmine chawda",
+            "Login Time": "31\/07\/2025 14:52:00",
+            "Duration": "97 minutes"
+        },
+        {
+            "Name": "Dr Jyotish",
+            "Login Time": "31\/07\/2025 14:53:00",
+            "Duration": "96 minutes"
+        },
+        {
+            "Name": "RICKY JAIN",
+            "Login Time": "31\/07\/2025 14:54:00",
+            "Duration": "95 minutes"
+        },
+        {
+            "Name": "Dr.Arjun Singh Banjare",
+            "Login Time": "31\/07\/2025 14:54:00",
+            "Duration": "95 minutes"
+        },
+        {
+            "Name": "Hari Mohan Singh",
+            "Login Time": "31\/07\/2025 14:56:00",
+            "Duration": "93 minutes"
+        },
+        {
+            "Name": "Ankur Mukherjee",
+            "Login Time": "31\/07\/2025 14:57:00",
+            "Duration": "92 minutes"
+        },
+        {
+            "Name": "Manzer nawab",
+            "Login Time": "31\/07\/2025 14:59:00",
+            "Duration": "90 minutes"
+        },
+        {
+            "Name": "Dr.Ashima Anthony",
+            "Login Time": "31\/07\/2025 14:59:00",
+            "Duration": "90 minutes"
+        },
+        {
+            "Name": "Dr. Ayushi Parmar",
+            "Login Time": "31\/07\/2025 14:59:00",
+            "Duration": "90 minutes"
+        },
+        {
+            "Name": "Ashish Meshram",
+            "Login Time": "31\/07\/2025 14:59:00",
+            "Duration": "90 minutes"
+        },
+        {
+            "Name": "Dr.Tanvi Tigga",
+            "Login Time": "31\/07\/2025 15:01:00",
+            "Duration": "88 minutes"
+        },
+        {
+            "Name": "Shrawan kumar tiwari",
+            "Login Time": "31\/07\/2025 15:01:00",
+            "Duration": "88 minutes"
+        },
+        {
+            "Name": "Pratiksha Yadav",
+            "Login Time": "31\/07\/2025 15:01:00",
+            "Duration": "88 minutes"
+        },
+        {
+            "Name": "Dr.Sparsh Bais",
+            "Login Time": "31\/07\/2025 15:01:00",
+            "Duration": "88 minutes"
+        },
+        {
+            "Name": "Jasmine chawda",
+            "Login Time": "31\/07\/2025 15:01:00",
+            "Duration": "88 minutes"
+        },
+        {
+            "Name": "Sweta Singh",
+            "Login Time": "31\/07\/2025 15:02:00",
+            "Duration": "87 minutes"
+        },
+        {
+            "Name": "Dr. Ashish Kumar Sinha",
+            "Login Time": "31\/07\/2025 15:03:00",
+            "Duration": "86 minutes"
+        },
+        {
+            "Name": "Dr Nivedita k Lakra",
+            "Login Time": "31\/07\/2025 15:04:00",
+            "Duration": "85 minutes"
+        },
+        {
+            "Name": "Roshni Ratrey",
+            "Login Time": "31\/07\/2025 15:05:00",
+            "Duration": "84 minutes"
+        },
+        {
+            "Name": "Dr priti nikhare",
+            "Login Time": "31\/07\/2025 15:06:00",
+            "Duration": "83 minutes"
+        },
+        {
+            "Name": "Richa Verma",
+            "Login Time": "31\/07\/2025 15:07:00",
+            "Duration": "83 minutes"
+        },
+        {
+            "Name": "gajendra dongre",
+            "Login Time": "31\/07\/2025 15:07:00",
+            "Duration": "82 minutes"
+        },
+        {
+            "Name": "Anandi Nirmala Toppo",
+            "Login Time": "31\/07\/2025 15:07:00",
+            "Duration": "82 minutes"
+        },
+        {
+            "Name": "Dr. Riya suman",
+            "Login Time": "31\/07\/2025 15:07:00",
+            "Duration": "82 minutes"
+        },
+        {
+            "Name": "Dr Bhoopesh Kumar Nayak",
+            "Login Time": "31\/07\/2025 15:07:00",
+            "Duration": "82 minutes"
+        },
+        {
+            "Name": "Dr Ashish Gupta",
+            "Login Time": "31\/07\/2025 15:08:00",
+            "Duration": "81 minutes"
+        },
+        {
+            "Name": "Poonam singh",
+            "Login Time": "31\/07\/2025 15:09:00",
+            "Duration": "80 minutes"
+        },
+        {
+            "Name": "Dr.shakuntala xalxo",
+            "Login Time": "31\/07\/2025 15:12:00",
+            "Duration": "77 minutes"
+        },
+        {
+            "Name": "Dr Amita Howlader",
+            "Login Time": "31\/07\/2025 15:13:00",
+            "Duration": "76 minutes"
+        },
+        {
+            "Name": "Rajshree deodhar",
+            "Login Time": "31\/07\/2025 15:13:00",
+            "Duration": "76 minutes"
+        },
+        {
+            "Name": "Dr vikas tiwari",
+            "Login Time": "31\/07\/2025 15:14:00",
+            "Duration": "75 minutes"
+        },
+        {
+            "Name": "Vaishalee",
+            "Login Time": "31\/07\/2025 15:17:00",
+            "Duration": "72 minutes"
+        },
+        {
+            "Name": "Dr Mayank Sharma",
+            "Login Time": "31\/07\/2025 15:24:00",
+            "Duration": "65 minutes"
+        },
+        {
+            "Name": "Shalvi verma",
+            "Login Time": "31\/07\/2025 15:28:00",
+            "Duration": "61 minutes"
+        },
+        {
+            "Name": "Domar Singh",
+            "Login Time": "31\/07\/2025 15:30:00",
+            "Duration": "59 minutes"
+        },
+        {
+            "Name": "Dr. Purnima patel",
+            "Login Time": "31\/07\/2025 15:32:00",
+            "Duration": "57 minutes"
+        },
+        {
+            "Name": "Shweta Shrivastava",
+            "Login Time": "31\/07\/2025 15:44:00",
+            "Duration": "45 minutes"
+        },
+        {
+            "Name": "Dr Rameet Singh Gandhi",
+            "Login Time": "31\/07\/2025 16:13:00",
+            "Duration": "16 minutes"
+        },
+        {
+            "Name": "Shikhar",
+            "Login Time": "31\/07\/2025 16:18:00",
+            "Duration": "11 minutes"
+        },
+        {
+            "Name": "Dr Thaneshwar sahu",
+            "Login Time": "31\/07\/2025 16:25:00",
+            "Duration": "4 minutes"
+        },
+        {
+            "Name": "Vedansh Dubey",
+            "Login Time": "31\/07\/2025 16:31:00",
+            "Duration": "Not attended"
+        },
+        {
+            "Name": "Muskan Rohra",
+            "Login Time": "31\/07\/2025 16:32:00",
+            "Duration": "Not attended"
+        },
+        {
+            "Name": "Shivam Garg",
+            "Login Time": "31\/07\/2025 16:33:00",
+            "Duration": "Not attended"
+        },
+        {
+            "Name": "```"
+        }
+    ]
+}
